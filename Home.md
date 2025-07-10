@@ -1,5 +1,5 @@
 # Mi elección:
-Elegí crear la app con NextJS, TypeScript y Tailwind
+Elegí crear la app con NextJS, TypeScript, Tailwind, persistencia en Sqlite3 y con las funcionalidades extras para mas picante!
 
 # Objetivo del proyecto
 El objetivo es completar un challenge propuesto por la Academia ForIT.
